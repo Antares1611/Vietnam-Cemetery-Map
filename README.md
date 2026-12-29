@@ -16,12 +16,12 @@ Rather than relying on raw counts, the analysis normalizes facility counts by **
 
 ## Data Limitations & OSM Quality Notes
 - **Crowdsourced Digital Footprint:** Because OSM is community-mapped, this dataset reflects *mapped digital footprint* as of November 2025—not an official government census.
-- **Data Gaps ("Vùng trũng số hóa"):** Provinces showing zero or very low counts do not necessarily lack cemeteries; they indicate under-mapped areas that need additional local OSM contributions.
+- **Data Gaps:** Provinces showing zero or very low counts do not necessarily lack cemeteries; they indicate under-mapped areas that need additional local OSM contributions.
 - **Feature Scope:** Captures designated, named, or bounded cemeteries (`landuse=cemetery`, `amenity=grave_yard`). Small, scattered household or garden graves common in Vietnam are not systematically represented on international map platforms.
 - **Macro Trend Value:** With **2,400+ mapped features**, the dataset remains reliable for identifying broad urban–rural spatial patterns and highlighting where digitization efforts are most needed.
 
 ## Tools, Sources & Workflow
-- **Software:** QGIS 3.36 | **Basemap:** Esri Dark (via HCMGIS / HHCM plugin)
+- **Software:** QGIS 3.36 | **Basemap:** Esri Dark (via HCMGIS plugin)
 - **Boundary Data:** Vietnam 34 post-merger administrative boundaries (`gisvn.com` / `.shp`, `.kml`, `GeoJSON`)
 - **Attribution:** `© OpenStreetMap contributors | 2025`
 - **Workflow:**
