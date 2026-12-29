@@ -5,7 +5,7 @@
 *Full high-resolution PDF: [Map_of_Cemetery_in_Vietnam.pdf](outputs/Map_of_Cemetery_in_Vietnam.pdf)*
 
 ## Overview
-Created for the **#30DayMapChallenge**, this project extracts, cleans, and maps **2,451 cemeteries and graveyards** across Vietnam using **OpenStreetMap (OSM)** data via the Overpass Turbo API (snapshot: November 4, 2025).
+Created for the **#30DayMapChallenge**, this project extracts, cleans, and maps **2,451 cemeteries and graveyards** across Vietnam using **OpenStreetMap (OSM)** data via the Overpass Turbo API (November 4, 2025).
 
 Rather than relying on raw counts, the analysis normalizes facility counts by **population (sites per 10,000 residents)** across post-merger provincial boundaries (34 provinces/cities) to make fair regional comparisons.
 
