@@ -19,7 +19,7 @@ Rather than relying on raw counts, the analysis normalizes facility counts by **
 - **Macro Trend Value:** With **2,400+ mapped features**, the dataset remains reliable for identifying broad urban–rural spatial patterns and highlighting where digitization efforts are most needed.
 
 ## Tools, Sources & Workflow
-- **Software:** QGIS 4.0.2 | **Basemap:** Esri Dark (via HCMGIS plugin)
+- **Software:** QGIS 3.36 | **Basemap:** Esri Dark (via HCMGIS plugin)
 - **Boundary Data:** Vietnam 34 post-merger administrative boundaries (`gisvn.com` / `.shp`, `.kml`, `GeoJSON`)
 - **Attribution:** `© OpenStreetMap contributors | 2025`
 - **Workflow:**
