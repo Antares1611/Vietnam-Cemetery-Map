@@ -1,8 +1,6 @@
 # Vietnam Cemetery Distribution Map (OSM & QGIS)
 
-![Map of Cemetery in Vietnam](outputs/vietnam_cemetery_preview.png)
-
-*Full high-resolution PDF: [Map_of_Cemetery_in_Vietnam.pdf](outputs/Map_of_Cemetery_in_Vietnam.pdf)*
+![Map of Cemetery in Vietnam](outputs/Map_of_Cemetery_in_Vietnam.png)
 
 ## Overview
 Created for the **#30DayMapChallenge**, this project extracts, cleans, and maps **2,451 cemeteries and graveyards** across Vietnam using **OpenStreetMap (OSM)** data via the Overpass Turbo API (November 4, 2025).
@@ -21,7 +19,7 @@ Rather than relying on raw counts, the analysis normalizes facility counts by **
 - **Macro Trend Value:** With **2,400+ mapped features**, the dataset remains reliable for identifying broad urban–rural spatial patterns and highlighting where digitization efforts are most needed.
 
 ## Tools, Sources & Workflow
-- **Software:** QGIS 3.36 | **Basemap:** Esri Dark (via HCMGIS plugin)
+- **Software:** QGIS 4.0.2 | **Basemap:** Esri Dark (via HCMGIS plugin)
 - **Boundary Data:** Vietnam 34 post-merger administrative boundaries (`gisvn.com` / `.shp`, `.kml`, `GeoJSON`)
 - **Attribution:** `© OpenStreetMap contributors | 2025`
 - **Workflow:**
