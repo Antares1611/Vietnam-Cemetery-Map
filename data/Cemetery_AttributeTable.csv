@@ -1,0 +1,35 @@
+fid,ma_tinh,ten_tinh,sap_nhap,quy_mo,tru_so,loai,cap,stt,dtich_km2,dan_so,matdo_km2,Number_Cemetery_Province,Cemetery_Population_Ratio
+1,"91",An Giang,"An Giang, Kiên Giang","102 đơn vị (14 phường , 85 xã, và 3 đặc khu: Phú Quốc, Kiên Hải, Thổ Châu)","Số 16C Tôn Đức Thắng, Mỹ Bình, An Giang",Tỉnh,1,32,9986.95,4995214,500.17,80,0.160153298737552
+2,"24",Bắc Ninh,"Bắc Ninh, Bắc Giang","99 đơn vị (33 phường, 66 xã)","Số 82 Hùng Vương, Bắc Giang, Bắc Ninh",Tỉnh,1,2,4718.61,3619443,767.06,172,0.47521124106665
+3,"96",Cà Mau,"Cà Mau, Bạc Liêu","64 đơn vị (9 phường, 55 xã)","Số 02 Hùng Vương, Tân Thành, Cà Mau",Tỉnh,1,34,6310.45,1988464,315.11,14,0.0704061023986353
+4,"92",Cần Thơ,"Cần Thơ, Sóc Trăng, Hậu Giang","103 đơn vị (31 phường, 72 xã)","Số 02 Hòa Bình, Ninh Kiều, Cần Thơ",Thành phố,1,33,6360.82,4199788,660.26,76,0.180961515200291
+5,"04",Cao Bằng,không sáp nhập,"56 đơn vị (3 phường, 53 xã)","Số 11 Hoàng Đình Giong, Thục Phán, Cao Bằng",Tỉnh,1,7,6700.38,573119,85.54,1,0.0174483833200435
+6,"48",Đà Nẵng,"Đà Nẵng, Quảng Nam","94 đơn vị (23 phường, 70 xã và 1 đặc khu Hoàng Sa)","Số 24 Trần Phú, Hải Châu, Đà Nẵng",Thành phố,1,21,11913.08,3122915,262.14,70,0.224149552581482
+7,"66",Đắk Lắk,"Đắk Lắk, Phú Yên","102 đơn vị (14 phường, 88 xã)","Số 9 Lê Duẩn, Buôn Ma Thuột, Đắk Lắk",Tỉnh,1,25,18096.37,3346853,184.95,32,0.0956122064518519
+8,"11",Điện Biên,không sáp nhập,"45 đơn vị (3 phường, 42 xã)","Số 851 Võ Nguyên Giáp, Mường Thanh, Điện Biên",Tỉnh,1,13,9539.27,673091,70.56,5,0.0742841606855537
+9,"75",Đồng Nai,"Đồng Nai, Bình Phước",95 đơn vị (23 phường và 72 xã),"Số 2 Nguyễn Văn Trị, Biên Hòa, Đồng Nai",Tỉnh,1,28,12737.36,4491408,352.62,124,0.276082689437254
+10,"82",Đồng Tháp,"Tiền Giang, Đồng Tháp","102 đơn vị (20 phường, 82 xã)","Số 12 30/4, Mỹ Tho, Đồng Tháp",Tỉnh,1,31,5939,4370046,735.82,15,0.034324581480378
+11,"52",Gia Lai,"Gia Lai, Bình Định","135 đơn vị (25 phường, 110 xã)","Số 1 Trần Phú, Quy Nhơn, Gia Lai",Tỉnh,1,24,21576.56,3583691,166.09,40,0.111616766066048
+12,"01",Hà Nội,không sáp nhập,"126 đơn vị (51 phường,  75 xã)","Số 79 Đinh Tiên Hoàng, Hoàn Kiếm, Hà Nội",Thành phố,1,1,3359.77,8807523,2621.47,475,0.539311677074247
+13,"42",Hà Tĩnh,không sáp nhập,"69 đơn vị (9 phường, 60 xã)","Số 1 Nguyễn Tất Thành, Thành Sen, Hà Tĩnh",Tỉnh,1,18,5994.85,1623061,270.74,45,0.277253904813189
+14,"31",Hải Phòng,"Hải Dương, Hải Phòng","114 đơn vị (45 phường, 67 xã và 2 đặc khu: Cát Hải và Bạch Long Vĩ)","Số 18 Hoàng Diệu, Thủy Nguyên, Hải Phòng",Thành phố,1,4,3194.73,4664124,1459.94,179,0.383780534136743
+15,"46",Huế,không sáp nhập,"40 đơn vị (21 phường, 19 xã)","Số 16 Lê Lợi, Thuận Hóa, Huế",Thành phố,1,20,4947.14,1432986,289.66,152,1.06072215639232
+16,"33",Hưng Yên,"Hưng Yên, Thái Bình","104 đơn vị (11 phường, 93 xã)","Số 10 Chùa Chuông, Phố Hiến, Hưng Yên",Tỉnh,1,5,2514.81,3567943,1418.77,156,0.437226715785538
+17,"56",Khánh Hòa,"Khánh Hòa, Ninh Thuận","65 đơn vị (16 phường, 48 xã và 1 đặc khu Trường Sa)","Số 1 Trần Phú, Nha Trang, Khánh Hòa",Tỉnh,1,23,8556.1,2243553,262.22,72,0.320919541459462
+18,"12",Lai Châu,không sáp nhập,"38 đơn vị (2 phường, 36 xã)",Đang cập nhật,Tỉnh,1,14,9068.73,512601,56.52,5,0.0975417527472635
+19,"68",Lâm Đồng,"Lâm Đồng, Đắk Nông, Bình Thuận","124 đơn vị (20 phường, 103 xã và 1 đặc khu Phú Quý)","Số 4 Trần Hưng Đạo, Xuân Hương Đà Lạt, Lâm Đồng",Tỉnh,1,26,24243.13,3872999,159.76,63,0.16266464308408
+20,"20",Lạng Sơn,không sáp nhập,"65 đơn vị (4 phường, 61 xã)",Đang cập nhật,Tỉnh,1,11,8309.67,881384,106.07,3,0.0340373775788986
+21,"15",Lào Cai,"Lào Cai, Yên Bái","99 đơn vị (10 phường, 89 xã)","Số 963 Yên Ninh, Yên Bái, Lào Cai",Tỉnh,1,9,13256.61,1770645,133.57,5,0.0282382973436234
+22,"40",Nghệ An,không sáp nhập,"130 đơn vị (11 phường, 119 xã)","Số 3 Trường Thi, Trường Vinh, Nghệ An",Tỉnh,1,17,16486.49,3831694,232.41,14,0.0365373644137554
+23,"37",Ninh Bình,"Hà Nam, Ninh Bình, Nam Định","129 đơn vị (32 phường, 97 xã)","Số 3 Lê Hồng Phong, Hoa Lư, Ninh Bình",Tỉnh,1,6,3821.39,4412264,1154.62,97,0.219841786438889
+24,"25",Phú Thọ,"Vĩnh Phúc, Phú Thọ, Hòa Bình","148 đơn vị (15 phường, 133 xã)",Đang cập nhật,Tỉnh,1,12,9361.42,4022493,429.69,12,0.029832245823672
+25,"51",Quảng Ngãi,"Quảng Ngãi, Kon Tum","96 đơn vị (9 phường, 86 xã và 1 đặc khu Lý Sơn)","Số 52 Hùng Vương, Nguyễn Nghiêm, Quảng Ngãi",Tỉnh,1,22,14832.53,2161735,145.74,21,0.0971441920494418
+26,"22",Quảng Ninh,không sáp nhập,"54 đơn vị (30 phường, 22 xã và 2 đặc khu: Vân Đồn và Cô Tô)","Số 219 Nguyễn Văn Cừ, Hạ Long, Quảng Ninh",Tỉnh,1,3,6154.84,1497447,243.3,19,0.126882620887417
+27,"44",Quảng Trị,"Quảng Trị, Quảng Bình","78 đơn vị (8 phường, 69 xã và 1 đặc khu Cồn Cỏ)","Số 6 Hùng Vương, Đồng Hới, Quảng Trị",Tỉnh,1,19,12699.99,1870844,147.31,194,1.03696513445269
+28,"14",Sơn La,không sáp nhập,"75 đơn vị (8 phường, 67 xã)",Đang cập nhật,Tỉnh,1,15,14108.89,1404587,99.55,0,0
+29,"80",Tây Ninh,"Tây Ninh, Long An","96 đơn vị (14 phường, 82 xã)","Số 136 Trần Hưng Đạo, Tân Ninh, Tây Ninh",Tỉnh,1,27,8536.41,3254170,381.21,64,0.196670733243807
+30,"19",Thái Nguyên,"Bắc Kạn, Thái Nguyên","92 đơn vị (15 phường, 77 xã)",Đang cập nhật,Tỉnh,1,10,8375.27,1799489,214.86,2,0.0111142663278297
+31,"38",Thanh Hóa,không sáp nhập,"166 đơn vị (19 phường, 147 xã)","Số 35 Đại lộ Lê Lợi, Hạc Thành, Thanh Hóa",Tỉnh,1,16,11114.78,4320947,388.76,30,0.0694292246583909
+32,"79",TP. Hồ Chí Minh,"Thành phố Hồ Chí Minh, Bà Rịa - Vũng Tàu, Bình Dương","168 đơn vị (113 phường, 54 xã và 1 đặc khu Côn Đảo)","Số 86 Lê Thánh Tôn, Sài Gòn, Hồ Chí Minh",Thành phố,1,29,6780.43,14668098,2163.3,191,0.1302145649695
+33,"08",Tuyên Quang,"Tuyên Quang, Hà Giang","124 đơn vị (7 phường, 117 xã)","Số 160 Trần Hưng Đạo, Minh Xuân, Tuyên Quang",Tỉnh,1,8,13795.52,1858056,134.69,5,0.0269098455590144
+34,"86",Vĩnh Long,"Vĩnh Long, Bến Tre, Trà Vinh","124 đơn vị (19 phường, 105 xã)","Số 88 Võ Văn Kiệt, Long Châu, Vĩnh Long",Tỉnh,1,30,6243.18,4257581,681.96,18,0.042277528014147
