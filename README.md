@@ -12,11 +12,11 @@ Rather than relying on raw counts, the analysis normalizes facility counts by **
 - **Highest Ratios:** **Quảng Trị** and **Huế** lead the country at approximately **1.0 site per 10,000 residents**.
 - **Urban Land Pressure:** Despite having the largest population, **Ho Chi Minh City** records only **0.13 sites per 10,000 residents** (ranked **16th** nationwide), reflecting urban land scarcity, relocation of large cemeteries to neighboring provinces, and the rise of cremation/columbarium facilities.
 
-## Top Provinces Snapshot (Preview)
+## Top Provinces (Preview)
 | Province / City | Total Sites | Population | Sites per 10,000 Residents |
 | :--- | :---: | :---: | :---: |
-| Cần Thơ (post-merger) | 76 | 4,199,788 | 0.18 |
-| Khánh Hòa (post-merger) | 72 | 2,243,553 | 0.32 |
+| Cần Thơ | 76 | 4,199,788 | 0.18 |
+| Khánh Hòa | 72 | 2,243,553 | 0.32 |
 
 *View the full dataset inline: [`data/Cemetery_AttributeTable.csv`](data/Cemetery_AttributeTable.csv)*
 
